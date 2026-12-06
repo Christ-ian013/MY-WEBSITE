@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <smart charset="UTF-8">
+  <smart name="viewport" content="width=device-width, initial-scale=1.0">
+  <smartname="description" content="A sample workflow for monitoring inventory and sales with Google Sheets.">
+  <title>Smart Stock | How It Works</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span> SMART STOCK</a>
+    <div class="nav-links"><a href="index.html">Home</a><a class="active" href="content.html">How It Works</a><a href="resources.html">Tips & Resources</a></div>
+  </nav></header>
+
+  <main class="container page-main">
+    <div class="page-heading"><p class="eyebrow">THE MAIN CONTENT</p><h1>How Google Sheets supports a business</h1><p class="lead">A spreadsheet can serve as a shared record for products, stock movement, and sales. Here is a simple workflow a small store can adapt.</p></div>
+
+    <section class="content-section">
+      <div class="section-number">01</div><div><h2>Set up an inventory sheet</h2><p>Create columns for each detail your store needs. A basic inventory list may include a product ID, product name, category, quantity, unit price, and reorder level.</p>
+      <div class="table-wrap"><table><caption>Example inventory list — fictional sample data</caption><thead><tr><th>Product ID</th><th>Product</th><th>Category</th><th>Stock</th><th>Unit price</th><th>Status</th></tr></thead><tbody>
+        <tr><td>P-001</td><td>Notebook</td><td>School supplies</td><td>42</td><td>₱35.00</td><td><span class="tag tag-good">In stock</span></td></tr>
+        <tr><td>P-002</td><td>Ballpen</td><td>School supplies</td><td>8</td><td>₱12.00</td><td><span class="tag tag-warn">Low stock</span></td></tr>
+        <tr><td>P-003</td><td>Folder</td><td>Office supplies</td><td>25</td><td>₱18.00</td><td><span class="tag tag-good">In stock</span></td></tr>
+        <tr><td>P-004</td><td>Bond paper</td><td>Office supplies</td><td>5</td><td>₱220.00</td><td><span class="tag tag-warn">Low stock</span></td></tr>
+      </tbody></table></div>
+      <p class="small-note">The quantities and prices above are examples only. Replace them with authorized sample data for your presentation.</p></div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-number">02</div><div><h2>Record each sale</h2><p>Use a separate sales sheet to record the date, transaction number, product, quantity sold, unit price, and total. Consistent entries make later review easier.</p>
+      <div class="formula-card"><span class="formula-label">EXAMPLE FORMULA</span><code>=D2*E2</code><p>If column D contains quantity sold and column E contains unit price, this formula calculates the line total in row 2.</p></div></div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-number">03</div><div><h2>Update stock and review totals</h2><p>After a sale, update the available quantity. A simple calculation is:</p><div class="equation"><span>Previous stock</span><b>−</b><span>Quantity sold</span><b>=</b><span>Remaining stock</span></div><p>Functions such as <code>SUM</code> can add sales amounts, while sorting and filters can help users review particular products or dates. Conditional formatting can highlight quantities below a chosen reorder level.</p></div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-number">04</div><div><h2>Share and collaborate carefully</h2><p>Google Sheets allows authorized collaborators to work on a spreadsheet. A business should give access only to people who need it, use appropriate sharing permissions, and avoid placing confidential customer or payment information in a classroom demonstration.</p></div>
+    </section>
+
+    <section class="callout"><div><p class="eyebrow">SAMPLE WORKFLOW</p><h2>Record → Calculate → Review → Reorder</h2><p>Keep entries consistent, check the sheet regularly, and verify important figures before making business decisions.</p></div><a class="button button-primary" href="resources.html">See tips & resources →</a></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">S</span> SMART STOCK</a><p>IT 111 – Introduction to Computing • Final Project</p></div><p class="footer-small">Prepared by: <strong>[Add group members]</strong><br>Replace this text with your names and section.</p></div></footer>
+</body>
+</html>
